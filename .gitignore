@@ -1,0 +1,5 @@
+.dfx/
+node_modules/
+.env
+error_plot.png
+other_repos/
